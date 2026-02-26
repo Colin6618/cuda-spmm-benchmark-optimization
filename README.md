@@ -23,14 +23,15 @@ and reproducible performance evaluation.
 Requirements:
 
 - CUDA Toolkit (`nvcc` in `PATH`)
-- Python 3 (for plotting)
-- `matplotlib` (`pip install matplotlib`)
+- Python 3 (and matplotlib for plotting)
 
 Compile binaries:
 
 ```bash
 make
 ```
+
+- Adjust the compilation parameters based on your NVIDIA device.
 
 ## Run Benchmarks
 
