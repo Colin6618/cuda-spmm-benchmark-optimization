@@ -4,6 +4,10 @@ This project benchmarks and optimizes Sparse Matrix × Dense Matrix (SpMM) on NV
 It includes a baseline CSR kernel, a warp-per-row optimized kernel, an automated benchmark script,
 and reproducible performance evaluation.
 
+## Project Report
+
+- [Public project report](REPORT_public.md)
+
 ## Repository Structure
 
 - `spmm_ref.cpp`: CPU reference implementation and result checking utilities.
